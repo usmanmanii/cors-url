@@ -6,6 +6,5 @@ coverage/
 node_modules/
 
 # env files
-.env
-.env.*
 !.env.example
+config.bat
